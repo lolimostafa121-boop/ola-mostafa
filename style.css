@@ -1,0 +1,259 @@
+/* إعداد عام */
+body {
+  font-family: "Cairo", sans-serif;
+  margin: 0;
+  padding: 0;
+  direction: rtl;
+  background-color: #ffffff;
+  color: #094683;
+}
+
+/* الهيدر */
+header {
+  background-color: #09427a;
+  padding: 20px 0;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 20px;
+  margin: 0 79px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #00aaff;
+}
+
+/* المحتوى العام */
+.container {
+  width: 80%;
+  margin: 40px auto;
+  text-align: center;
+}
+
+/* الصور */
+img {
+  max-width: 100%;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+/* إعداد الفوتر العام */
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* علشان الصفحة تمتد لطول الشاشة */
+}
+
+main {
+  flex: 1;
+}
+
+footer {
+  background-color: #003366;
+  color: white;
+  text-align: center;
+  padding: 10px 0;
+  width: 100%;
+  margin-top: auto; /* بتنزل الفوتر لتحت */
+}
+
+/* النماذج */
+form {
+  width: 60%;
+  margin: 0 auto;
+  text-align: right;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #003366;
+  border-radius: 5px;
+}
+
+button {
+  background-color: #003366;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0055aa;
+}
+
+/* صفحة بيانات الموقع */
+main.data-page {
+  direction: rtl;
+  background-color: #f9f9f9;
+  border-radius: 15px;
+  width: 70%;
+  margin: 80px auto;       /* مسافة من فوق وتحت */
+  padding: 50px 70px;      /* مسافة داخلية من الحواف */
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+main.data-page h2 {
+  text-align: center;      /* العنوان في النص */
+  color: #004aad;
+  margin-bottom: 40px;
+  font-size: 30px;
+  font-weight: bold;
+}
+
+main.data-page .info {
+  text-align: right;       /* النص العربي من اليمين */
+  line-height: 2;
+  font-size: 20px;
+  color: #222;
+  margin-right: 20px;      /* مسافة بسيطة من اليمين */
+}
+
+/* صفحة تواصل معنا */
+main.contact-page {
+  background-color: #f9f9f9;
+  border-radius: 15px;
+  width: 60%;
+  margin: 80px auto;
+  padding: 40px 60px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+main.contact-page h2 {
+  text-align: center;
+  color: #004aad;
+  margin-bottom: 40px;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+/* الصندوق اللي فيه المعلومات */
+.contact-box {
+  background-color: #fff;
+  border: 2px solid #004aad;
+  border-radius: 10px;
+  padding: 30px 40px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+  width: 50%;              /* ← هنا خلت الصندوق أضيق */
+  margin: 0 auto;          /* ← يخليه في النص */
+}
+
+/* تنسيق داخل الصندوق */
+.contact-box label {
+  font-weight: bold;
+  color: #003366;
+}
+
+.contact-box input,
+.contact-box textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0 20px 0;
+  border: 1px solid #004aad;
+  border-radius: 5px;
+}
+
+.contact-box button {
+  background-color: #004aad;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  display: block;
+  margin: 0 auto;
+}
+
+.contact-box button:hover {
+  background-color: #0066cc;
+}
+.content-container {
+  display: flex;
+  align-items: center;   /* عشان الصورة والنص يكونوا في نفس الخط */
+  justify-content: space-between;
+  gap: 30px;             /* مسافة بين الصورة والكلام */
+}
+
+.college-img {
+  width: 400px;          /* تقدري تصغريها أو تكبريها */
+  border-radius: 10px;
+}
+/* صفحة الأنشطة */
+.activities-page {
+  width: 90%;
+  margin: 60px auto;
+  text-align: center;
+}
+
+.activities-page h2 {
+  color: #004aad;
+  margin: 40px 0 20px;
+  font-size: 28px;
+  border-bottom: 2px solid #004aad;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+  margin-bottom: 50px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+  transition: transform 0.3s;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+}
+/* صفحة عن المدرسة */
+.about-page {
+  width: 80%;
+  margin: 60px auto;
+  background-color: #f9f9f9;
+  border-radius: 15px;
+  padding: 40px 60px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+.about-page h2 {
+  text-align: center;
+  color: #004aad;
+  margin-bottom: 30px;
+  font-size: 30px;
+}
+
+.school-info h3 {
+  color: #003366;
+  border-bottom: 2px solid #004aad;
+  display: inline-block;
+  padding-bottom: 5px;
+  margin-top: 30px;
+}
+
+.school-info p {
+  line-height: 1.8;
+  font-size: 18px;
+  margin: 5px 0;
+  color: #222;
+}
